@@ -1,0 +1,1 @@
+Tools are functions the agent can call, e.g., calculators or retrievers. Tool choice is part of agent policy.

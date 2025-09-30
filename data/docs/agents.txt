@@ -1,0 +1,1 @@
+Agents perceive, reason, and act. In LLM tooling, an agent decides when to use a tool and how to parse results.

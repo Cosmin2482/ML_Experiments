@@ -1,0 +1,1 @@
+Retrieval Augmented Generation retrieves relevant context from a corpus and passes it to a generator to improve accuracy.
